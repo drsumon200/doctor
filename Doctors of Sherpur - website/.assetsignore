@@ -1,0 +1,4 @@
+.netlify
+.netlify/**
+netlify.toml
+README.md
