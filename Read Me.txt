@@ -1,0 +1,5 @@
+Files Uploaded on - Netlify.app
+
+Name: Doctor24
+Internal Link: https://app.netlify.com/projects/doctor24/overview
+Public Link: https://doctor24.netlify.app/

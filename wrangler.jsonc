@@ -1,0 +1,19 @@
+{
+  "name": "doctor24",
+  "compatibility_date": "2026-12-13",
+  "assets": {
+    "directory": "./Doctors of Sherpur - website",
+    "not_found_handling": "single-page-application"
+  },
+  "observability": {
+    "enabled": true,
+    "logs": {
+      "enabled": true,
+      "head_sampling_rate": 1
+    },
+    "traces": {
+      "enabled": true,
+      "head_sampling_rate": 0.01
+    }
+  }
+}
